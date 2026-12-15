@@ -1,0 +1,5 @@
+.build/
+dist/
+screenshots/
+.DS_Store
+Resources/cursor-iconset/
